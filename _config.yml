@@ -16,10 +16,10 @@ navbar-links:
   "About Us": https://ilr.cornell.edu/labor-dynamics-institute
   "Github": https://github.com/labordynamicsinstitute/replicability-training
 
-trainingday: 21 August 2026
-trainingloc: Ives 108
-applicationdate: July 2026
-applicationclose: August 17 2026
+trainingday: 22 January 2027
+trainingloc: TBD
+applicationdate: November 2026
+applicationclose: December 10 2026
 
 # README.md carries front matter (for the favicon include), so tell
 # jekyll-readme-index to still treat it as the site's homepage.
